@@ -15,7 +15,7 @@ prices = load_prices()
 st.title("Stock Risk and Return Explorer")
 st.caption("Analysis of past prices only. No predictions.")
 
-with st.expander("New to stocks? Read this first"):
+with st.expander("New to stocks? Read this first it will help"):
     st.markdown("""
 - **Return:** how much the stock earned per year.
 - **Volatility:** how bumpy the ride was (this is the risk).
